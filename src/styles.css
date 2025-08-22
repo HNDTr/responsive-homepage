@@ -1,3 +1,244 @@
-.header{
-    color: blue;
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
+
+.header {
+    position: relative;
+    margin: auto;
+}
+
+.style-wrapper {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform-origin: 0;
+  z-index: -1;
+  background-color: rgb(0, 135, 169);
+  transform: skewY(-10deg);
+}
+
+.header .wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 50px;
+}
+
+.header .img-wrapper {
+  position: relative;
+  box-shadow: 0px 0px 15px 0px rgba(0,0,0,0.75);
+  width: min(100% - 20px, 400px);
+}
+
+.header .img-wrapper img {
+  width: 100%;
+  vertical-align: middle; /* or top or bottom */
+}
+
+.img-wrapper h1 {
+  position: absolute;
+  bottom: 10px;
+  left: 0; 
+  width: 100%;
+  text-align: center;
+  color: white;
+  font-size: 40px;
+  z-index: 2;
+}
+
+.about-me {
+  width: min(100vw - 40px, 600px);
+  padding: 20px;
+  box-shadow: 0px 0px 15px 0px rgba(0,0,0,0.75);
+  background-color: white;
+}
+
+.about-me h2 {
+  margin-bottom: 20px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 20px;
+  justify-content: flex-end;
+  margin-top: 20px;
+}
+
+i {
+  color: black;
+  font-size: 32px;
+}
+
+p {
+  line-height: 1.3em;
+  font-size: 20px;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: Cooper;
+  letter-spacing: .02em;
+  line-height: 1em;
+}
+
+.about-me h2 {
+  font-size: 50px;
+}
+
+.card-wrapper{
+  box-shadow: 0px 0px 15px 0px rgba(0,0,0,0.75);
+}
+
+
+.card-wrapper img{
+  width: 100%;
+  height: 250px;
+  display: block;
+  object-fit: cover;
+}
+
+.projects{
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px ,1fr));
+  gap: 50px;
+}
+
+.info {
+  background-color: white;
+  padding: 20px;
+}
+
+.title{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+i:hover{
+  cursor: pointer;
+}
+
+section .wrapper{
+  margin: 80px 50px;
+}
+
+section .wrapper h1{
+  font-size: 2rem;
+  margin-bottom: 35px;
+} 
+
+footer .wrapper{
+  background-color: rgb(0, 135, 169);
+  color: white;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+}
+
+.footer-img {
+  max-width: 550px;
+}
+
+.footer-img img{
+  width: 100%;
+  display: block;
+}
+
+.phone-wrapper, .email-wrapper{
+  display: flex;
+  gap: 15px;
+}
+
+.phone-wrapper img, .email-wrapper img{
+  max-width: 20px;
+}
+
+.footer-info{
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.social-icons-wrapper{
+  display: flex;
+  gap: 15px;
+}
+
+@media (max-width: 1100px) {
+    .img-wrapper h1 {
+    font-size: 48px;
+    text-align: left;
+    left: 15px;
+  }
+  
+  .about-me {
+    margin: auto;
+  } 
+  
+  /* .footer .wrapper {
+    align-items: center;
+    flex-direction: column;
+  } */
+  
+  /* .contact-info {
+    text-align: center;
+  }
+   */
+  /* .social-icons.footer-icons {
+    justify-content: center;
+  } */
+  
+  /* .footer .img-wrapper {
+    width: calc(100vw - 40px);
+  } */
+}
+
+@media (min-width: 800px) and (max-width: 1100px) {
+  .header .wrapper {
+    display: block;
+  }
+  
+  .header .img-wrapper {
+    width: 350px;
+    height: 350px;
+    float: left;
+    margin-right: 1rem;
+  }
+
+  .img-wrapper h1{
+    /* top: 10px;
+    left: 4em;
+    font-size: 3rem;
+    text-align: right; */
+  }
+  
+  .about-me {
+    margin-top: 60px;
+    width: 700px;
+  }
+
+  .footer-info{
+    justify-content: space-evenly;
+  }
+}
+
+@media (max-width: 800px) {
+  .header .wrapper {
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .about-me {
+    margin: 0;
+  }
+
+  footer .wrapper{
+    flex-direction: column;
+  }
+}
+
